@@ -8,17 +8,7 @@
 
 ## How it works
 
-```mermaid
-flowchart LR
-    D[Source data] --> C{Data checks<br/>pass?}
-    C -->|no| X[No report]
-    C -->|yes| K[16 KPIs<br/>in SQL]
-    K --> M[Compare with last month,<br/>last year and target]
-    M --> W[Write the<br/>commentary]
-    W --> E[Excel pack]
-    W --> P[One-page PDF]
-    style X fill:#dc2626,color:#fff
-```
+<p align="center"><img src="docs/diagrams/how-it-works.png" alt="How it works: Source data, Data checks pass?, No report, 16 KPIs in SQL, Compare with last month, last year and target, Write the commentary, Excel pack, One-page PDF" width="784"></p>
 
 ## It explains what changed
 

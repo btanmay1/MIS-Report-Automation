@@ -1,0 +1,9 @@
+flowchart LR
+    D[Source data] --> C{Data checks<br/>pass?}
+    C -->|no| X[No report]
+    C -->|yes| K[16 KPIs<br/>in SQL]
+    K --> M[Compare with last month,<br/>last year and target]
+    M --> W[Write the<br/>commentary]
+    W --> E[Excel pack]
+    W --> P[One-page PDF]
+    style X fill:#dc2626,color:#fff
